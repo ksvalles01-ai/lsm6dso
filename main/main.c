@@ -41,7 +41,7 @@ static const char *TAG = "LSM6DSO";
 #define REG_CTRL2_G         0x11
 #define REG_CTRL3_C         0x12
 
-#define REG_OUTX_L_G        0x18
+#define REG_OUTX_L_G        0x12
 #define REG_OUTX_L_XL       0x28
 
 #define CTRL1_XL_104HZ_2G   0x40
